@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files (large datasets)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Results and outputs
+results/**/*.png
+results/**/*.jpg
+results/**/*.jpeg
+results/**/*.npy
+results/**/*.npz
+!results/**/.gitkeep
+
+# Models (if any)
+*.h5
+*.pkl
+*.pth
+*.onnx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.pdf
+!docs/*.pdf
+*.log
+.cache/
