@@ -91,7 +91,6 @@ Each module follows a structured research approach:
 - Emphasis on mathematical understanding over tool usage
 
 ## Author
-[Your Name]
-
+Saad Asif
 ## Date
 November 29, 2025
