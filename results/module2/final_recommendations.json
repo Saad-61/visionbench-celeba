@@ -1,0 +1,9 @@
+{
+  "best_combination": "GLCM",
+  "best_silhouette": 0.30053654313087463,
+  "best_davies_bouldin": 1.0544333312269196,
+  "subset_size": 120,
+  "image_size": 96,
+  "n_clusters": 5,
+  "pca_components": 64
+}

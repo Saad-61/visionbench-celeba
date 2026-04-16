@@ -1,0 +1,114 @@
+{
+  "experiment_info": {
+    "dataset": "CelebA",
+    "attributes": [
+      "Smiling",
+      "Male",
+      "Young",
+      "Eyeglasses",
+      "Attractive"
+    ],
+    "train_size": 1200,
+    "val_size": 160,
+    "test_size": 160,
+    "image_size": "128x128",
+    "epochs": 1,
+    "device": "cuda"
+  },
+  "baseline_cnn": {
+    "architecture": "SimpleCNN",
+    "history": {
+      "epoch": 1,
+      "train_loss": 0.5656578470217554,
+      "train_acc": 0.6896666666666667,
+      "val_loss": 0.5563488781452179,
+      "val_acc": 0.7125
+    },
+    "test_metrics": {
+      "overall_acc": 0.73625,
+      "overall_f1": 0.656910569105691,
+      "inference_time": 2.3428232669830322,
+      "attr_results": [
+        {
+          "Attribute": "Smiling",
+          "Accuracy": 0.50625,
+          "F1-Score": 0.3247863247863248,
+          "AUC": 0.7132081527844647
+        },
+        {
+          "Attribute": "Male",
+          "Accuracy": 0.71875,
+          "F1-Score": 0.26229508196721313,
+          "AUC": 0.8511726326926468
+        },
+        {
+          "Attribute": "Young",
+          "Accuracy": 0.8,
+          "F1-Score": 0.8888888888888888,
+          "AUC": 0.727783203125
+        },
+        {
+          "Attribute": "Eyeglasses",
+          "Accuracy": 0.95,
+          "F1-Score": 0.0,
+          "AUC": 0.7146381578947368
+        },
+        {
+          "Attribute": "Attractive",
+          "Accuracy": 0.70625,
+          "F1-Score": 0.6666666666666666,
+          "AUC": 0.79625
+        }
+      ],
+      "training_time_minutes": 0.2902965625127157
+    }
+  },
+  "resnet50_transfer": {
+    "architecture": "ResNet50",
+    "history": {
+      "epoch": 1,
+      "train_loss": 0.4060652675597291,
+      "train_acc": 0.8126666666666666,
+      "val_loss": 0.3499457061290741,
+      "val_acc": 0.85375
+    },
+    "test_metrics": {
+      "overall_acc": 0.86,
+      "overall_f1": 0.8530183727034121,
+      "inference_time": 0.5956363677978516,
+      "attr_results": [
+        {
+          "Attribute": "Smiling",
+          "Accuracy": 0.88125,
+          "F1-Score": 0.8972972972972973,
+          "AUC": 0.9471994864387738
+        },
+        {
+          "Attribute": "Male",
+          "Accuracy": 0.875,
+          "F1-Score": 0.8360655737704918,
+          "AUC": 0.9779580320931053
+        },
+        {
+          "Attribute": "Young",
+          "Accuracy": 0.85,
+          "F1-Score": 0.9083969465648855,
+          "AUC": 0.78173828125
+        },
+        {
+          "Attribute": "Eyeglasses",
+          "Accuracy": 0.9625,
+          "F1-Score": 0.7,
+          "AUC": 0.9876644736842106
+        },
+        {
+          "Attribute": "Attractive",
+          "Accuracy": 0.73125,
+          "F1-Score": 0.7514450867052023,
+          "AUC": 0.81984375
+        }
+      ],
+      "training_time_minutes": 0.15093716382980346
+    }
+  }
+}

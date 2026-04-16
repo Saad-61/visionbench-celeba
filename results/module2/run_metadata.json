@@ -1,0 +1,16 @@
+{
+  "filenames_sample": [
+    "136980.jpg",
+    "025105.jpg",
+    "001199.jpg",
+    "123811.jpg",
+    "045026.jpg",
+    "090223.jpg",
+    "113971.jpg",
+    "014517.jpg",
+    "026150.jpg",
+    "026882.jpg"
+  ],
+  "num_images": 120,
+  "label_positive_ratio_smiling": 0.44166666666666665
+}

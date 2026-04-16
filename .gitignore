@@ -24,7 +24,7 @@ wheels/
 venv/
 env/
 ENV/
-.venv
+.venv/
 
 # Jupyter Notebook
 .ipynb_checkpoints
@@ -50,6 +50,9 @@ results/**/*.jpeg
 results/**/*.npy
 results/**/*.npz
 !results/**/.gitkeep
+!results/module1/module1_*_fast.jpg
+!results/module2/visualizations/ablation_top10.png
+!results/module3/visualizations/model_comparison_fast.png
 
 # Models (if any)
 *.h5
