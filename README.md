@@ -142,14 +142,19 @@ Generated:
 - `results/module3/checkpoints/*.pth`
 - `results/module3/visualizations/model_comparison_fast.png`
 
-## Referenced visual results
+## Visual results
 
-- Module 1 preprocessing sample:
-  - `results/module1/module1_clahe_bilateral_fast.jpg`
-- Module 2 ablation chart:
-  - `results/module2/visualizations/ablation_top10.png`
-- Module 3 model comparison chart:
-  - `results/module3/visualizations/model_comparison_fast.png`
+### Module 1 sample output (CLAHE + Bilateral)
+
+![Module 1 CLAHE + Bilateral result](results/module1/module1_clahe_bilateral_fast.jpg)
+
+### Module 2 feature ablation (top combinations)
+
+![Module 2 ablation top combinations](results/module2/visualizations/ablation_top10.png)
+
+### Module 3 model comparison (Baseline CNN vs ResNet50)
+
+![Module 3 model comparison](results/module3/visualizations/model_comparison_fast.png)
 
 ## Latest fast-run metrics (from committed artifacts)
 
